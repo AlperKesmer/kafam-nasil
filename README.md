@@ -25,4 +25,4 @@ Reflex, memory and party games for iPhone.
 
 ## Code
 
-The app is live, so its source code is private. I am happy to show it in an interview.
+The app is live, so its source code is private.
