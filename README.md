@@ -1,11 +1,10 @@
-# Am I Drunk?
+# Kafam Nasıl
 
-Reflex, memory and party games for iPhone, called Kafam Nasıl in Turkish.
+Reflex, memory and party games for iPhone.
 
 [Download on the App Store](https://apps.apple.com/tr/app/kafam-nas%C4%B1l/id6818615231)
 
 <p>
-  <img src="screenshots/home.png" width="230" alt="Home screen">
   <img src="screenshots/reaction.png" width="230" alt="Reaction test">
   <img src="screenshots/games.png" width="230" alt="Games list">
 </p>
@@ -16,9 +15,7 @@ Reflex, memory and party games for iPhone, called Kafam Nasıl in Turkish.
 
 **Play with friends.** Reflex Duel, Finger Roulette, Never Have I Ever, chess and more on one phone.
 
-**Night group.** Join a group with a code and see who got home safely. The app never shares your location.
-
-**Look after yourself.** Water reminders, a taxi shortcut and a list of apps to stay away from tonight.
+**Group.** Join a group with a code and see who got home safely. The app never shares your location.
 
 ## Built with
 
@@ -29,5 +26,3 @@ Reflex, memory and party games for iPhone, called Kafam Nasıl in Turkish.
 ## Code
 
 The app is live, so its source code is private. I am happy to show it in an interview.
-
-*Just for fun. The app is not a medical device and does not measure alcohol. Never drink and drive.*
