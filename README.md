@@ -2,7 +2,7 @@
 
 Reflex, memory and party games for iPhone.
 
-[Download on the App Store](https://apps.apple.com/tr/app/kafam-nas%C4%B1l/id6818615231)
+[Download on the App Store](https://apps.apple.com/de/app/am-i-drunk-reflex-game/id6818615231)
 
 <p>
   <img src="screenshots/reaction.png" width="230" alt="Reaction test">
